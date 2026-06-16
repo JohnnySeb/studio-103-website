@@ -4,28 +4,40 @@
     "src": "editor.deps.json"
   },
   "resources/css/app.css": {
-    "file": "assets/app-kkidmzgt.css",
+    "file": "assets/app-Cl0UtVIQ.css",
+    "name": "app",
+    "names": [
+      "app.css"
+    ],
     "src": "resources/css/app.css",
     "isEntry": true
   },
   "resources/css/editor.css": {
-    "file": "assets/editor-D9qjv71X.css",
+    "file": "assets/editor-Dd_XfLMr.css",
+    "name": "editor",
+    "names": [
+      "editor.css"
+    ],
     "src": "resources/css/editor.css",
     "isEntry": true
   },
   "resources/css/login.css": {
-    "file": "assets/login-BA75IStO.css",
+    "file": "assets/login-CPE3RYOf.css",
+    "name": "login",
+    "names": [
+      "login.css"
+    ],
     "src": "resources/css/login.css",
     "isEntry": true
   },
   "resources/js/app.js": {
-    "file": "assets/app-6RK1_0yp.js",
+    "file": "assets/app-BxRTChzm.js",
     "name": "app",
     "src": "resources/js/app.js",
     "isEntry": true
   },
   "resources/js/editor.js": {
-    "file": "assets/editor-CfU4GbSP.js",
+    "file": "assets/editor-Dqo-zVGR.js",
     "name": "editor",
     "src": "resources/js/editor.js",
     "isEntry": true

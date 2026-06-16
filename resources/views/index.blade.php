@@ -5,5 +5,3 @@
         @includeFirst(['partials.content-' . get_post_type(), 'partials.content'])
     @endwhile
 @endsection
-
-@include('partials.intro')
